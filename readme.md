@@ -1,10 +1,3 @@
-Perfeito 👏
-Abaixo está o README **pronto para copiar e colar direto no GitHub**.
-Está totalmente formatado em Markdown e o GitHub irá interpretar corretamente como `.md`.
-
----
-
-````markdown
 # 📊 Sistema ETL com Python e Streamlit
 
 ## 🎯 Objetivo
