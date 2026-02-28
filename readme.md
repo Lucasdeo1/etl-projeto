@@ -186,4 +186,3 @@ Além disso, a aplicação exibirá um gráfico com a distribuição dos cliente
 
 Lucas Silva
 
-```
